@@ -7,7 +7,7 @@ YouTube Excel course ki free practice files.
 
 | Video | Practice file |
 |---|---|
-| Video 01 | [Download](https://github.com/waheed7222/excel-practice-files/raw/refs/heads/main/Practice%201.1%20Excel%20Interface%20Tour.xlsx)) |
+| Video 01 | [Download](https://github.com/waheed7222/excel-practice-files/raw/refs/heads/main/Practice%201.1%20Excel%20Interface%20Tour.xlsx) |
 
 <!--
 When a file is uploaded, replace "Coming soon" with a direct download link:
